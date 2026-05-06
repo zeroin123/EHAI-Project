@@ -1,0 +1,45 @@
+# ---- VIIRS raw files (too large for GitHub: 11.6 GB + 341 MB) ----
+data/raw/ethiopia_ntl_viirs.tif
+data/raw/VNL_npp_2025_global_vcmslcfg_v2_c202604011200.average_masked.dat.tif.gz
+
+# ---- All other data files are included in the repo ----
+# data/raw/        <- keep (HFRHIS CSV, WorldPop, admin shapefiles)
+# data/processed/  <- keep (clipped rasters, ~10 MB)
+# data/outputs/    <- keep (GeoJSON/CSV/JSON for dashboard, ~22 MB)
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ---- Environments ----
+.env
+.venv/
+venv/
+env/
+.conda/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Streamlit ----
+.streamlit/secrets.toml

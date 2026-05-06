@@ -1,0 +1,13 @@
+{
+  "effective_coverage_pct": 7.44,
+  "dark_facility_count": 26019,
+  "dark_facility_pct": 64.28,
+  "population_at_risk_millions": 107.343,
+  "paper_coverage_woreda_count": 1026,
+  "total_facilities": 40478,
+  "well_lit_count": 8727,
+  "dim_count": 5732,
+  "total_woredas": 1148,
+  "mean_ehai": 18.08,
+  "computed_at": "2026-05-05T19:43:16.370352Z"
+}

@@ -1,0 +1,119 @@
+/* EHAI Ethiopia Dashboard — Light Mode CSS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"], .stApp {
+    font-family: 'Inter', sans-serif !important;
+    background-color: #ffffff;
+    color: #1a1a2e;
+}
+
+/* Restore Streamlit's icon font — must not be overridden by Inter */
+.material-symbols-rounded,
+[class*="material-symbols"],
+[data-testid="collapsedControl"] span,
+[data-testid="stSidebarCollapsedControl"] span {
+    font-family: 'Material Symbols Rounded' !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #f8f9fa;
+    border-right: 1px solid #e9ecef;
+}
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] button,
+[data-testid="stSidebar"] a,
+[data-testid="stSidebar"] li,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* KPI card numbers */
+[data-testid="metric-container"] [data-testid="stMetricValue"] {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: #1a5276;
+}
+[data-testid="metric-container"] [data-testid="stMetricLabel"] {
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+[data-testid="metric-container"] {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1.1rem 1.4rem;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+/* Table cells */
+.dataframe td, .dataframe th {
+    font-family: 'Inter', sans-serif !important;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* Header bar */
+.ehai-header {
+    background: linear-gradient(90deg, #1a5276, #1a9850);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.2rem;
+}
+
+/* Tier colour badges */
+.tier-well-lit { color: #1a9850; font-weight: 600; }
+.tier-dim      { color: #d68910; font-weight: 600; }
+.tier-dark     { color: #c0392b; font-weight: 600; }
+
+/* Action badges */
+.action-electrification { background: #fef9e7; border: 1px solid #f9ca24; border-radius: 4px; padding: 2px 8px; font-size: 0.85rem; }
+.action-new-facility    { background: #eafaf1; border: 1px solid #52be80; border-radius: 4px; padding: 2px 8px; font-size: 0.85rem; }
+.action-hew             { background: #eaf4fb; border: 1px solid #5dade2; border-radius: 4px; padding: 2px 8px; font-size: 0.85rem; }
+
+/* Divider */
+hr {
+    border-color: #e9ecef;
+}
+
+/* Info / warning boxes */
+[data-testid="stAlert"] {
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Buttons */
+[data-testid="stDownloadButton"] button {
+    background-color: #1a5276 !important;
+    color: white !important;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 500;
+}
+[data-testid="stDownloadButton"] button:hover {
+    background-color: #154360 !important;
+}
+
+/* Selectbox and multiselect */
+[data-testid="stMultiSelect"], [data-testid="stSelectbox"] {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Nav links in sidebar */
+[data-testid="stSidebarNavLink"] {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.92rem;
+    font-weight: 500;
+}
